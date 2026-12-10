@@ -1,0 +1,8 @@
+model = "hamugao-2-fulgor"
+model_provider = "hamugao"
+
+[model_providers.hamugao]
+name = "Hamugao AI"
+base_url = "https://hamugao.com/api/v1"
+env_key = "HAMUGAO_API_KEY"
+wire_api = "responses"
